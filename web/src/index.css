@@ -1,11 +1,11 @@
 @import "tailwindcss";
 
 @theme {
-  --color-ink-950: #150b22;
-  --color-ink-900: #1e1030;
-  --color-ink-800: #2b1642;
-  --color-ink-700: #6d28d9;
-  --color-ink-600: #8b5cf6;
+  --color-ink-950: #262d1b;
+  --color-ink-900: #333b22;
+  --color-ink-800: #40492c;
+  --color-ink-700: #6b7a3c;
+  --color-ink-600: #94815a;
   --color-paper: #f2f0ea;
 
   --font-display: "Archivo", ui-sans-serif, system-ui, sans-serif;
@@ -38,9 +38,8 @@ body::before {
   inset: 0;
   z-index: -1;
   background-image:
-    radial-gradient(1200px 800px at 82% -5%, color-mix(in srgb, var(--color-ink-600) 45%, transparent), transparent 62%),
-    radial-gradient(1000px 900px at -8% 40%, color-mix(in srgb, var(--color-ink-700) 55%, transparent), transparent 60%),
-    radial-gradient(900px 700px at 55% 105%, color-mix(in srgb, var(--color-ink-700) 40%, transparent), transparent 65%);
+    radial-gradient(1100px 750px at 85% -8%, color-mix(in srgb, var(--color-ink-700) 32%, transparent), transparent 65%),
+    radial-gradient(1000px 850px at -10% 45%, color-mix(in srgb, var(--color-ink-600) 26%, transparent), transparent 62%);
   pointer-events: none;
 }
 

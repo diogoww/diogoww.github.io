@@ -39,3 +39,5 @@ build/
 uploads/
 tmp/
 temp/
+
+/awesome-claude-code-subagents-main

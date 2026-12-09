@@ -2,7 +2,7 @@
 
 Landing page pessoal em formato one-page/SPA, com identidade visual dark editorial em tons de verde militar.
 
-**Site:** [www.diogoww.github.io](https://www.diogoww.github.io)
+**Site:** [diogoww.github.io](https://diogoww.github.io)
 
 ![React](https://img.shields.io/badge/React-19-222222?style=flat-square&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-222222?style=flat-square&logo=typescript&logoColor=3178C6)
